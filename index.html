@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fbf5e9">
-<title>Gustova · Pastelería artesanal</title>
+<title>Gustova · Pastelería artesanal en Villa de Mayo</title>
 <meta name="description" content="Conocé la carta de Gustova. Medialunas de manteca, tortas, rolls y hojaldres artesanales para acompañar el café.">
 <link rel="icon" href="assets/logo-gustova.jpg">
 <link rel="preload" as="image" href="assets/medialuna-manteca.png">
@@ -198,6 +198,39 @@ h1{line-height:.98}
 .ribbon span{gap:3vw}
 .ribbon .flower{width:16px}
 }
+
+.social{display:inline-flex;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid currentColor;font-size:15px}
+.social:hover{color:var(--rust)}
+.intro .social{margin:26px 0 0 22px}
+.intro .btn{display:inline-flex;vertical-align:middle;margin-right:0}
+#productos .notice{color:var(--muted);font-size:14px;line-height:1.5;margin:-6px 0 22px}
+.product[data-category="bebidas"] .product-media img{inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:normal}
+.product[data-category="bebidas"] .product-media:hover img{transform:scale(1.06)}
+.product-media img[src$="medialunas-cafe.jpg"]{object-position:top left;scale:1.85;transform-origin:top left}
+.modal-media:has(.drink){overflow:hidden;padding:0;position:relative}
+.modal-media .drink{width:100%;height:100%;position:absolute;object-fit:cover}
+.modal-media .coffee{scale:1.85;transform-origin:top left}
+.cart-thumb:has(.drink){display:block}
+.cart-thumb .drink{object-fit:cover;width:100%;height:100%}
+.cart-thumb .coffee{scale:1.85;transform-origin:top left}
+.story address{margin-top:24px;line-height:1.6;font-style:normal;font-weight:600}
+.contacts{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:20px}
+.contacts .btn{font-size:15px;padding:14px 22px}
+.gallery-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 25px;margin-bottom:24px}
+.gallery-head h2{margin-bottom:8px}
+#whatsapp{margin-bottom:6px;font-size:15px;padding:14px 10px;gap:12px}
+#checkoutBtn{display:block;margin:auto;padding:9px 12px;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.drawer-foot{padding-bottom:max(14px,env(safe-area-inset-bottom))}
+.demo-note{font-size:12px;line-height:1.35;margin-top:4px}
+@media(max-width:760px){
+ .intro .social{font-size:13px;margin:16px 0 0 12px;vertical-align:middle}
+ .intro .btn{padding:13px 16px;gap:10px}
+ .filters{display:grid;grid-template-columns:repeat(5,auto);gap:4px}
+ .filter{padding:12px 3px;font-size:clamp(10px,3vw,14px)}
+ .contacts{gap:12px}.contacts .btn{padding:13px 16px}.contacts .social{font-size:14px}
+ .cart-items{padding:10px}.drawer-foot{padding:12px}.cart-price{font-size:12px}
+}
+@media(min-width:761px) and (max-width:1150px){.ribbon,.ribbon span{gap:1.7vw;font-size:1.12vw}.ribbon .flower{width:2vw}.bar nav{gap:2vw}}
 </style>
 </head>
 <body>
@@ -209,17 +242,17 @@ h1{line-height:.98}
 <header><div class="container bar">
 <button id="menuBtn" class="icon-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu"><svg class="icon" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
 <a class="brand" href="#" aria-label="Gustova inicio">gustova</a>
-<nav aria-label="Principal"><a href="#productos">La carta</a><a href="#experiencia">La casa</a><a href="#galeria">Galería</a></nav>
+<nav aria-label="Principal"><a href="#productos">La carta</a><a href="#experiencia">La casa</a><a href="#galeria">Galería</a><a href="#visita">Contacto</a></nav>
 <button class="bag" id="cartBtn" aria-label="Abrir carrito"><svg class="icon" viewBox="0 0 24 24"><path d="M5 8h14l1 12H4L5 8Z M9 10V6a3 3 0 0 1 6 0v4"/></svg><span>Mi pedido</span><span id="cartCount">0</span></button>
 </div></header>
-<div hidden id="mobileMenuBackdrop"></div><nav hidden id="mobileMenu" aria-label="Menú móvil"><a href="#productos">La carta</a><a href="#experiencia">La casa</a><a href="#galeria">Galería</a></nav>
+<div hidden id="mobileMenuBackdrop"></div><nav hidden id="mobileMenu" aria-label="Menú móvil"><a href="#productos">La carta</a><a href="#experiencia">La casa</a><a href="#galeria">Galería</a><a href="#visita">Contacto</a></nav>
 <main>
 <section class="container hero">
 <div class="intro">
 <div class="eyebrow"><svg class="flower"><use href="#flower"/></svg>Pastelería artesanal</div>
 <h1>La pausa<br><em>más rica.<svg class="swoosh" viewBox="0 0 400 24" fill="none"><path d="M3 20 Q163 -7 395 11 Q230 4 75 21" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></em></h1>
 <p>Medialunas de manteca, hojaldres y tortas para acompañar el café de todos los días.</p>
-<a class="btn" href="#productos">Ver la carta <svg class="icon"><use href="#arrow"/></svg></a>
+<a class="btn" href="#productos">Ver la carta <svg class="icon"><use href="#arrow"/></svg></a><a class="social" href="https://wa.me/541141904783" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
 </div>
 <div class="showcase" role="region" aria-label="Favoritos de la casa">
 <div class="stage">
@@ -236,12 +269,13 @@ h1{line-height:.98}
 </div>
 </section>
 <div class="ribbon"><span><svg class="flower"><use href="#flower"/></svg>Hecho a mano</span><span><svg class="flower"><use href="#flower"/></svg>Hojaldres</span><span><svg class="flower"><use href="#flower"/></svg>Gustova</span><span><svg class="flower"><use href="#flower"/></svg>Tortas</span><span><svg class="flower"><use href="#flower"/></svg>Pastelería artesanal</span><svg class="flower"><use href="#flower"/></svg></div>
-<section class="section" id="productos"><div class="container"><div class="eyebrow">Elegí tu antojo</div><h2>La carta</h2>
+<section class="section" id="productos"><div class="container"><div class="eyebrow">Elegí tu antojo</div><h2>La carta</h2><p class="notice">Precios orientativos. Consultá por WhatsApp qué hay hoy y cuánto sale.</p>
         <div class="filters" aria-label="Filtrar productos">
           <button class="filter active" data-filter="all">Todo</button>
           <button class="filter" data-filter="hojaldres">Hojaldres</button>
           <button class="filter" data-filter="tortas">Tortas</button>
           <button class="filter" data-filter="especiales">Especiales</button>
+          <button class="filter" data-filter="bebidas">Bebidas</button>
         </div>
 
         <div class="products" id="productGrid"></div>
@@ -250,16 +284,16 @@ h1{line-height:.98}
 
 <section id="experiencia" class="story"><div class="container">
 <figure><img loading="lazy" src="assets/interior-mesas.jpg" alt="Mesas de madera bajo las lámparas de Gustova"></figure>
-<div><div class="eyebrow">La casa Gustova</div><h2>Una mesa<br><em>sin apuro.</em></h2><p>Un café recién hecho, la luz tibia sobre la mesa y una decisión difícil frente a la vitrina. ¿Hoy toca hojaldre o una porción de torta?</p></div>
+<div><div class="eyebrow">La casa Gustova</div><h2>Una mesa<br><em>sin apuro.</em></h2><p>Un café recién hecho, la luz tibia sobre la mesa y una decisión difícil frente a la vitrina. ¿Hoy toca hojaldre o una porción de torta?</p><address id="visita">Av. Pres. Juan Domingo Perón 2054<br>Villa de Mayo, Buenos Aires</address><div class="contacts"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Gustova+Pasteleria+Av.+Pres.+Juan+Domingo+Peron+2054+Villa+de+Mayo+Buenos+Aires+Argentina" target="_blank" rel="noopener noreferrer">Cómo llegar <span aria-hidden="true">↗</span></a><a class="social" href="https://wa.me/541141904783" target="_blank" rel="noopener noreferrer">11 4190-4783 <span aria-hidden="true">↗</span></a></div></div>
 </div></section>
-<section id="galeria" class="section container"><div class="eyebrow">Galería</div><h2>En Gustova</h2>
+<section id="galeria" class="section container"><div class="eyebrow">Galería</div><div class="gallery-head"><h2>En Gustova</h2><a class="social" href="https://www.instagram.com/gustova.pasteleria/" target="_blank" rel="noopener noreferrer">@gustova.pasteleria <span aria-hidden="true">↗</span></a></div>
 <div class="gallery">
 <img loading="lazy" src="assets/medialunas-cafe.jpg" alt="Medialunas y café">
 <img loading="lazy" src="assets/interior-mostrador.jpg" alt="Mostrador y vitrina">
 <img loading="lazy" src="assets/limonadas-gustova.jpg" alt="Limonadas con romero">
 <img loading="lazy" src="assets/jugos-gustova.jpg" alt="Jugos de frutas">
 </div></section></main>
-<footer><div class="container"><div class="foot"><a href="#" class="brand">gustova</a><a href="#productos">Ver la carta</a><a href="#">Volver arriba ↑</a></div><small>Tienda de demostración · Precios ilustrativos · No se procesan pedidos ni pagos.</small></div></footer>
+<footer><div class="container"><div class="foot"><a href="#" class="brand">gustova</a><a href="#productos">Ver la carta</a><a class="" href="https://www.instagram.com/gustova.pasteleria/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a><a class="" href="https://wa.me/541141904783" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a><a href="#">Volver arriba ↑</a></div><small>Sitio de demostración · Fotos y precios ilustrativos. Los pedidos se coordinan directamente con el local.</small></div></footer>
   <div class="drawer-backdrop" id="drawerBackdrop"></div>
   <aside role="dialog" aria-modal="true" class="drawer" id="drawer" aria-label="Carrito">
     <div class="drawer-head">
@@ -272,8 +306,8 @@ h1{line-height:.98}
     <div class="drawer-foot">
       <div class="subtotal"><span>Subtotal</span><span id="subtotal">$0</span></div>
       <div class="tiny">Precios ilustrativos en pesos argentinos.</div>
-      <button class="btn btn-primary checkout" id="checkoutBtn">Copiar pedido</button>
-      <div class="demo-note">Tienda de demostración · Sin envíos ni cobros reales</div>
+      <a id="whatsapp" class="btn" href="https://wa.me/541141904783" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp ↗</a><button id="checkoutBtn">Copiar pedido</button>
+      <div class="demo-note">Se abre un borrador. El pedido se confirma con el local.</div>
     </div>
   </aside>
 
@@ -354,10 +388,30 @@ h1{line-height:.98}
         description:"Una pieza de hojaldre crocante y liviana con relleno de dulce de leche. Texturas contrastantes y una terminación limpia, pensada para la merienda.",
         price:5600, category:"hojaldres", badge:"favorito",
         image:"assets/hojaldre-dulce-de-leche.png"
+      },
+      {
+        id:"cremona", name:"Cremona", short:"Hojaldre salado para compartir.",
+        description:"Capas doradas y crocantes que se separan con la mano. Consultá si hay cremonas en la tanda de hoy.",
+        category:"hojaldres", badge:"salado", image:"assets/cremona.webp"
+      },
+      {
+        id:"cafe", name:"Café", short:"Para acompañar una medialuna.",
+        description:"Para tomar solo o con algo dulce. Consultá las variedades y tamaños disponibles. La pastelería se pide aparte.",
+        category:"bebidas", badge:"caliente", image:"assets/medialunas-cafe.jpg"
+      },
+      {
+        id:"limonada", name:"Limonada", short:"Una pausa fresca entre bocados.",
+        description:"Una opción cítrica para acompañar el roll de pistacho o una porción de torta de chocolate.",
+        category:"bebidas", badge:"fría", image:"assets/limonadas-gustova.jpg"
+      },
+      {
+        id:"jugo", name:"Jugo de frutas", short:"Consultá los sabores de hoy.",
+        description:"Para sumar fruta al desayuno o a la merienda. Preguntá por los sabores de la barra antes de elegir.",
+        category:"bebidas", badge:"frío", image:"assets/jugos-gustova.jpg"
       }
     ];
 
-    const money = n => new Intl.NumberFormat("es-AR",{style:"currency",currency:"ARS",maximumFractionDigits:0}).format(n);
+    const money = n => !Number.isFinite(n) ? "Consultar" : new Intl.NumberFormat("es-AR",{style:"currency",currency:"ARS",maximumFractionDigits:0}).format(n);
     let cart = {};
     let modalProductId = null;
 
@@ -400,7 +454,7 @@ h1{line-height:.98}
     function addToCart(id){
       cart[id]=(cart[id]||0)+1;
       updateCart();
-      showToast();
+      if(!document.body.classList.contains("modal-open")) showToast();
     }
 
     function changeQty(id,delta){
@@ -419,6 +473,11 @@ h1{line-height:.98}
       cartCount.textContent=count;
       cartCount.style.display=count ? "grid":"none";
       let total=0;
+      let unpriced=0;
+      const chat=document.getElementById('whatsapp');
+      chat.href=entries.length?'https://wa.me/541141904783?text='+encodeURIComponent(orderText()):'https://wa.me/541141904783';
+      chat.textContent=entries.length?'Consultar pedido por WhatsApp ↗':'Consultar por WhatsApp ↗';
+      document.getElementById("checkoutBtn").hidden=!entries.length;
 
       if(!entries.length){
         cartItems.innerHTML=`
@@ -432,9 +491,9 @@ h1{line-height:.98}
       }else{
         cartItems.innerHTML=entries.map(([id,q])=>{
           const p=PRODUCTS.find(x=>x.id===id);
-          total += p.price*q;
+          if(p.price) total += p.price*q; else unpriced++;
           return `<div class="cart-item">
-            <div class="cart-thumb"><img src="${p.image}" alt=""></div>
+            <div class="cart-thumb"><img class="${photoClass(p)}" src="${p.image}" alt=""></div>
             <div>
               <h4>${p.name}</h4>
               <div class="qty">
@@ -447,7 +506,9 @@ h1{line-height:.98}
           </div>`;
         }).join("");
       }
-      subtotal.textContent=money(total);
+      subtotal.textContent=unpriced?'A consultar':money(total);
+      subtotal.previousElementSibling.textContent=unpriced?'Total':'Subtotal estimado';
+      document.querySelector('.tiny').textContent=unpriced?'Hay productos sin precio. El local confirma el total.':'Precios orientativos en pesos argentinos.';
     }
 
     function openCart(){setMobileMenu(false);panel("cart",true)}
@@ -456,9 +517,12 @@ h1{line-height:.98}
     document.getElementById("closeCart").addEventListener("click",closeCart);
     document.getElementById("drawerBackdrop").addEventListener("click",closeCart);
 
+    function photoClass(p){return p.category==="bebidas"?(p.id==="cafe"?"drink coffee":"drink"):""}
     function openProduct(id){
       const p=PRODUCTS.find(x=>x.id===id);
       modalProductId=id;
+      document.getElementById('modalImage').className=photoClass(p);
+      document.querySelector('.modal-meta').textContent=(p.id==="cremona"?"Imagen ilustrativa generada con IA":"Imagen ilustrativa")+" · Precio y disponibilidad a confirmar con el local.";
       document.getElementById("modalImage").src=p.image;
       document.getElementById("modalImage").alt=p.name;
       document.getElementById("modalTitle").textContent=p.name;
@@ -535,12 +599,15 @@ h1{line-height:.98}
       if(open) el.querySelector('button').focus({preventScroll:true});
       else origin?.focus({preventScroll:true});
     }
-    async function copyOrder(){
+    function orderText(){
       const lines=Object.entries(cart).map(([id,q])=>{
         const p=PRODUCTS.find(x=>x.id===id);
-        return q+' × '+p.name+' · '+money(q*p.price);
+        return q+' × '+p.name;
       });
-      const summary=['Gustova · Pedido de ejemplo',...lines,'Total: '+subtotal.textContent].join('\n');
+      return ['¡Hola, Gustova! ¿Me confirman disponibilidad y precio para este pedido?', '', ...lines, '', '¡Gracias!'].join('\n');
+    }
+    async function copyOrder(){
+      const summary=orderText();
       try{await navigator.clipboard.writeText(summary);showToastCustom('Pedido copiado')}
       catch{window.prompt('Copiá el pedido',summary)}
     }
@@ -556,7 +623,7 @@ h1{line-height:.98}
     document.querySelectorAll('.filter').forEach(b=>b.setAttribute('aria-pressed',b.classList.contains('active')));
     const reduced=matchMedia('(prefers-reduced-motion:reduce)');
     const stage=document.querySelector('.stage'),feature=byId('feature'),caption=byId('caption');
-    const picks=['medialuna-manteca','roll-pistacho','cheesecake','mini-shot'].map(id=>PRODUCTS.find(p=>p.id===id));
+    const picks=['medialuna-manteca','roll-pistacho','cheesecake','mini-shot','cremona'].map(id=>PRODUCTS.find(p=>p.id===id));
     let current=0,swipe=null,swiped=false;
     function select(step){
       current=(current+step+picks.length)%picks.length;
@@ -564,7 +631,7 @@ h1{line-height:.98}
       img.src=p.image;
       feature.setAttribute('aria-label','Ver '+p.name);
       caption.innerHTML=p.name+'<small>'+money(p.price)+'</small>';
-      stage.style.setProperty('--disc',['#f5d3b5','#d6ddb6','#f1c6be','#eac5a0'][current]);
+      stage.style.setProperty('--disc',['#f5d3b5','#d6ddb6','#f1c6be','#eac5a0','#ebdcad'][current]);
       if(step&&!reduced.matches) img.animate([{transform:'translateX('+step*12+'%) rotate('+step*15+'deg) scale(.93)',opacity:.25},{transform:'scale(1.2)',opacity:1}],{duration:480,easing:'cubic-bezier(.16,.8,.3,1)'});
     }
     byId('prev').onclick=()=>select(-1);
